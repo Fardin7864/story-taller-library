@@ -1,1 +1,36 @@
-{"format":1,"stories":[]}
+{
+ "format": 1,
+ "stories": [],
+ "tales": {
+  "version": 1,
+  "size": 196703,
+  "sha256": "b53cdb8595ee8b5b9e9a9a2a3769149b32320ec6006b40a0fb3af9f2d1b8e95a",
+  "file": "tales/tales-1-b53cdb8595ee.json",
+  "keys": [
+   "ant_and_grasshopper_bn",
+   "chorui_bagh_pitha_bn",
+   "different_duckling_bn",
+   "dushtu_bagh_bn",
+   "elves_and_shoemaker_bn",
+   "enormous_turnip_bn",
+   "fisherman_and_genie_bn",
+   "ghumonto_puri_bn",
+   "hare_and_tortoise_bn",
+   "hodja_coat_bn",
+   "kumir_shiyal_chash_bn",
+   "lau_gorgor_bn",
+   "lion_and_mouse_bn",
+   "magic_porridge_pot_bn",
+   "nilkamal_lalkamal_bn",
+   "norohori_das_bn",
+   "panta_buri_bn",
+   "sat_bhai_champa_bn",
+   "shepherd_boy_tiger_bn",
+   "thirsty_crow_bn",
+   "town_mouse_country_mouse_bn",
+   "tuntuni_biral_bn",
+   "tuntuni_napit_bn",
+   "tuntuni_raja_bn"
+  ]
+ }
+}
