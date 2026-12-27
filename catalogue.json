@@ -2,10 +2,10 @@
  "format": 1,
  "stories": [],
  "tales": {
-  "version": 6,
-  "size": 376930,
-  "sha256": "1fcf7e982962e8902a1129f6b6e0a74330bb7d57986bd7110cc3e2bc7c834e8e",
-  "file": "tales/tales-6-1fcf7e982962.json",
+  "version": 7,
+  "size": 385719,
+  "sha256": "44323ae95be9854f04bdbb1a200233dfba913f65b1a4f986a52434aee9d2a88e",
+  "file": "tales/tales-7-44323ae95be9.json",
   "keys": [
    "akher_fol_bn",
    "ant_and_grasshopper_bn",
